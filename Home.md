@@ -1,3 +1,1 @@
-# **Welcome to the AAT Script Visualizer Wiki!**
-
-## 
+# **Check [Wiki in Gitbook](https://mafeeyawat.gitbook.io/aat-script-visualizer) instead, I like writing there better than the plain markdown in GitHub**
